@@ -91,7 +91,7 @@ Berisi form kontak untuk mengirim pesan kepada Perunggu.
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/username/suara-perunggu.git
+   [https://github.com/adityanf12/UTS-PemWEB.git]
    ```
 
 2. Masuk ke folder proyek:
